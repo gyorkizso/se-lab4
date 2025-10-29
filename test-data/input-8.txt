@@ -1,0 +1,4 @@
+GT4500,2,0,0,0  # Primary has 2 torpedoes, secondary empty
+TORPEDO,SINGLE  # Fires primary (first time)
+TORPEDO,SINGLE  # Secondary empty → fires primary again (special branch)
+EXIT
