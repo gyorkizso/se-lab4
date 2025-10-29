@@ -1,0 +1,3 @@
+GT4500,1,0,1,0  # Both stores have 1 torpedo, no failure
+TORPEDO,SINGLE  # Should fire from primary
+EXIT

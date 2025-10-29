@@ -1,0 +1,3 @@
+GT4500,0,0,1,0  # Primary empty, secondary has 1 torpedo
+TORPEDO,ALL  # ALL mode should still succeed (secondary fires)
+EXIT

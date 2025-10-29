@@ -1,0 +1,4 @@
+GT4500,0,0,0,0  # Both torpedo stores empty
+TORPEDO,SINGLE  # SINGLE should fail
+TORPEDO,ALL     # ALL should also fail
+EXIT

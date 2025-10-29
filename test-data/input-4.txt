@@ -1,0 +1,3 @@
+GT4500,1,1.0,1,0  # Primary always fails (failure rate = 1.0), secondary ok
+TORPEDO,SINGLE  # Should fail because primary reports failure and we don't try the other
+EXIT

@@ -1,0 +1,3 @@
+SUCCESS  # <- GT4500
+SUCCESS  # <- First SINGLE (primary)
+SUCCESS  # <- Second SINGLE (secondary)
