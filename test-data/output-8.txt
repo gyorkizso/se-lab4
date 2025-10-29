@@ -1,0 +1,3 @@
+SUCCESS  # <- GT4500 initialization
+SUCCESS  # <- First SINGLE (primary fired)
+SUCCESS  # <- Second SINGLE (secondary empty, primary fired again)
